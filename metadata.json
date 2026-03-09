@@ -1,0 +1,7 @@
+{
+  "name": "Aerial Plant Monitoring System",
+  "description": "AI-based aerial crop monitoring system integrating drone imagery for early crop stress detection and yield prediction.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
